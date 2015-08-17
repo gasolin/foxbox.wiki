@@ -1,5 +1,9 @@
 # Instructions
 
+You could use FoxBox to setup your FirefoxOS Build Environment with following 2 approaches:
+
+- Auto-configured VM (Virtual Machine) powered by vagrant and virtualbox.
+- Config by Ubuntu 12.04(LTS) install script
 
 
 ## In Virtual Machine
