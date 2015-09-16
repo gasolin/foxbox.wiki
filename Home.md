@@ -201,6 +201,25 @@ You can run following command to delete the VM anytime.
 
 The shared folders will be detached and the VM will be deleted. The basic vagrant box and the fetched source code will still exist so you don't have to fetch again.
 
+### Share failed
+
+When you got message:
+```
+NFS is reporting that your exports file is invalid. Vagrant does
+this check before making any changes to the file. Please correct
+the issues below and execute "vagrant reload":
+```
+
+It usually happened if you had some previous images/boxes installed in my virtual box, so there were a few invalid entries in /etc/exports already. So I had to clean up that file and restart my vagrant box.
+
+```
+sudo rm /etc/exports
+sudo touch /etc/exports
+
+vagrant halt
+./configure.sh
+```
+
 ### Rerun the configure process
 
 If there's any issue that make the setup process fail. You can re-run the configure process by following command:
@@ -223,21 +242,16 @@ As it seems `-f` or `--force-broken` flag allows it to recover from network erro
 
 ## Short term
 
-- enable developer jump into B2G development without pain
 - enable developer jump into gaia development without pain
 
 ## Mid term
 
 - Utils
-  - backup/restore tool by dietrich
-  - easy switch between versions
+  - backup/restore tool
 - ship a preconfigured box with b2g source
 - l10n and keyboard layout settings
 - customization
 
 ## Long term
 
-- able to compile all Firefox projects (for those can be done in linux)
-  - Firefox Desktop
-  - Firefox for Android
-
+- Local test Firefox OS in VM
