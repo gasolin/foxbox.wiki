@@ -220,6 +220,8 @@ vagrant halt
 ./configure.sh
 ```
 
+(Edit from [stackoverflow](http://stackoverflow.com/questions/20726248/vagrant-error-nfs-is-reporting-that-your-exports-file-is-invalid))
+
 ### Rerun the configure process
 
 If there's any issue that make the setup process fail. You can re-run the configure process by following command:
