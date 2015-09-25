@@ -14,14 +14,18 @@ In the Start Search box, type cmd, and then press CTRL+SHIFT+ENTER.
 
 1.3. Install vagrant-vbguest plugin in command line
 
-vagrant plugin install vagrant-vbguest
-#vagrant plugin install vagrant-winnfsd
+```
+> vagrant plugin install vagrant-vbguest
+```
 
 1.4 Setup gaia path in command line
 
-set GAIA_PATH=C:\Users\lin\Documents\GitHub\foxbox\gaia
+```
+> set GAIA_PATH=C:\Users\lin\Documents\GitHub\foxbox\gaia
+```
 
 # Run vagrant in command line
 
-vagrant up
-
+```
+> vagrant up
+```
