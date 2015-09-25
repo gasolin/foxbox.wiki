@@ -12,9 +12,10 @@ Clone foxbox with Github Desktop.
 Click Start.
 In the Start Search box, type cmd, and then press CTRL+SHIFT+ENTER.
 
-1.3. Install winfs plugin in command line
+1.3. Install vagrant-vbguest plugin in command line
 
-vagrant plugin install vagrant-winnfsd
+vagrant plugin install vagrant-vbguest
+#vagrant plugin install vagrant-winnfsd
 
 1.4 Setup gaia path in command line
 
