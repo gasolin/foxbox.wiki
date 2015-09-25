@@ -1,4 +1,4 @@
-1. Prerequisite:
+# Prerequisite:
 
 1.1. Download and install:
 * [Github Desktop](https://desktop.github.com/)
@@ -20,7 +20,7 @@ vagrant plugin install vagrant-winnfsd
 
 set GAIA_PATH=C:\Users\lin\Documents\GitHub\foxbox\gaia
 
-2. Run vagrant in command line
+# Run vagrant in command line
 
 vagrant up
 
