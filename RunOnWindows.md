@@ -5,7 +5,11 @@
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
-Clone foxbox with Github Desktop.
+Install vagrant 1.5 or above (Some distro like Ubuntu now provides 1.4 via apt-get, please download the `.deb` from the [officail download page](https://www.vagrantup.com/downloads.html) instead.
+
+Virtual Machine is also required, the free option is VirtualBox, downlaod it from the [officail download page](https://www.virtualbox.org/wiki/Downloads).
+
+Then [Download](http://github.com/gasolin/foxbox/releases) or Clone http://github.com/gasolin/foxbox.git via `git clone` command to local computer (we call it Host OS).
 
 1.2. Start a Command Prompt as an Administrator
 
