@@ -1,4 +1,4 @@
-(welcome to edit if you have to solve any other problem that not mentioned in this instruction)
+(welcome to edit Reference and QnA section if you have to solve any other problem that not mentioned in this instruction)
 
 # Prerequisite:
 
