@@ -41,3 +41,8 @@ Open `Vagrantfile` and replace `GAIA_PATH` to your foxbox path for gaia. Such as
 ```
 > vagrant up
 ```
+
+# Reference
+* Support windows nfs system https://github.com/gasolin/foxbox/issues/40
+
+# QnA
