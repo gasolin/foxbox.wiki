@@ -34,7 +34,16 @@ And to use nfs as shared folder, you need install winnfsd on windows.
 
 1.4 Setup gaia path
 
-Open `Vagrantfile` and replace `GAIA_PATH` to your foxbox path for gaia. Such as "C:\Users\lin\Documents\GitHub\foxbox\gaia".
+Use `SETX` command to set permanent environment variable:
+
+```
+SETX GAIA_PATH C:\Users\[user]\Documents\GitHub\foxbox\gaia
+```
+
+Then restart the console.
+
+Or open `Vagrantfile` and replace `GAIA_PATH` to your foxbox path for gaia. Such as `"C:\\Users\\[user]\\Documents\\GitHub\\foxbox\\gaia"`.
+ 
 
 2. Run vagrant in command line
 
