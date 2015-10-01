@@ -44,12 +44,15 @@ Then restart the console.
 
 Or open `Vagrantfile` and replace `GAIA_PATH` to your foxbox path for gaia. Such as `"C:\\Users\\[user]\\Documents\\GitHub\\foxbox\\gaia"`.
  
+# Run foxbox
 
-2. Run vagrant in command line
+Run following command in command line
 
 ```
 > vagrant up
 ```
+
+Once the VM is opened, you have a fully settled Ubuntu develop environment. You could login with username/password `vagrant/vagrant` in VM.
 
 # Reference
 * Support windows nfs system https://github.com/gasolin/foxbox/issues/40
